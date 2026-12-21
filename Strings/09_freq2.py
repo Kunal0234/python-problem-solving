@@ -23,3 +23,4 @@ if second == 0:
 else:
     print("Character:", second_char)
     print("Frequency:", second)
+
